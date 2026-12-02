@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estoque</title>
+    <link rel="stylesheet" href="./styles/estilo.css">
+</head>
+
+<body>
+    <main>
+        <header>
+        <h1>Controle de Estoque do Gigante da Colina</h1>
+        <p>Cadastre , consultar, atualizar e remover movimentações</p>
+        </header>
+
+        <section>
+          <div>
+            <span>Dados da Movimentação</span>
+            <h2>Gerenciar Estoque</h2>
+          </div>
+          
+          <div class="fields">
+            <label class="field">
+                <span>ID:</span>
+                <input type="text" id="id"  placeholder="Ex: 007" autocomplete="off">
+            </label>
+                
+            <label for="field">
+                <span>Produto:</span>
+                <input type="text" id="produto" placeholder="Nome do Produto" autocomplete="off">
+            </label>
+            
+            <label for="field">
+                <span>Tipo de movimentação:</span>
+                <input type="text" id="tipo-mov" placeholder="Tipo de movimentação" autocomplete="off">
+            </label>
+            <label for="field">
+                <span>Quantidade:</span>
+                <input type="text" id="quantidade" placeholder="Quantidade" autocomplete="off">
+            </label>
+            <label for="field">
+                <span>Responsável:</span>
+                <input type="text" id="responsavel" placeholder="Nome do Responsável" autocomplete="off">
+            </label>
+        </div>
+        
+        <div class="action">
+            <button class="primary" type="button" onclick ="criar()">Criar Movimentação</button>
+            <button class="secondary" type="button" onclick ="buscarTodos()">Buscar Movimentações</button>
+            <button class="secondary" type="button" onclick ="alterar()">Alterar Movimentação</button>
+            <button class="danger" type="button" onclick ="deletar()">Deletar Movimentação</button>
+        </div>
+
+        <p id="feedback" id="resultado"></p>
+
+        </section>
+        
+        <section>
+            <div>
+                <span>Movimentações Cadastradas</span>
+                <h2>Lista de Movimentações</h2>
+            </div>
+            <ul id="ListaMovimentacoes"></ul>
+        </section>  
+    </main>
+    <script src="./scripts/index.js"></script>
+</body>
+</html>

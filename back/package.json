@@ -1,0 +1,24 @@
+{
+  "name": "avaliacaodesweb",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/NikoGuedes/AvaliacaoDesWeb#readme",
+  "bugs": {
+    "url": "https://github.com/NikoGuedes/AvaliacaoDesWeb/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NikoGuedes/AvaliacaoDesWeb.git"
+  },
+  "license": "ISC",
+  "author": "nikolas guedes",
+  "type": "module",
+  "main": "index.js",
+  "scripts": { 
+    "test": "jest",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6"
+  }
+}
